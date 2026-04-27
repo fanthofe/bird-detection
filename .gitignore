@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+src/models/petrel_model.onnx
+.superpowers/

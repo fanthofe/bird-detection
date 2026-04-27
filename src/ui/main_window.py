@@ -1,4 +1,5 @@
 from PyQt6.QtWidgets import QMainWindow, QTabWidget
+from src.core.models import PhotoStatus
 from src.ui.tab_import import TabImport
 from src.ui.tab_processing import TabProcessing
 from src.ui.tab_validation import TabValidation
@@ -39,7 +40,7 @@ class MainWindow(QMainWindow):
 
     def _on_processing_done(self, results: list):
         self._all_results = results
-        pending = [r for r in results if r.statut.value == "pending"]
+        pending = [r for r in results if r.statut == PhotoStatus.PENDING_VALIDATION]
         if pending:
             self.tabs.setTabEnabled(2, True)
             self.tabs.setCurrentIndex(2)

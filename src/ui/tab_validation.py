@@ -145,7 +145,7 @@ class TabValidation(QWidget):
             self._show_current()
 
     def _prev(self):
-        if self._index > 0:
+        if 0 < self._index < len(self._queue):
             self._apply(self._queue[self._index])
             self._index -= 1
             self._show_current()

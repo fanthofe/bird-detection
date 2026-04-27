@@ -5,3 +5,6 @@ dist/
 build/
 src/models/petrel_model.onnx
 .superpowers/
+*.pt
+*.egg-info/
+*.egg
